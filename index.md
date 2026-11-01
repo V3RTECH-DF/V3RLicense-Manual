@@ -32,6 +32,8 @@ Este manual é para a equipe da V3RTECH e da RIT, em dois papéis: quem **opera*
 - **[…renovar uma licença vencida?](/processos/renovar-licenca/)**
 - **[…revogar uma licença?](/processos/revogar-licenca/)**
 - **[…liberar uma ativação para o cliente trocar de domínio?](/processos/liberar-ativacao/)**
+- **[…ver quais sites de clientes pararam de se comunicar?](/processos/acompanhar-instalacoes-silenciosas/)**
+- **[…resolver um aviso do plano depois de um estorno?](/processos/resolver-avisos-do-plano/)**
 - **[…publicar uma versão nova?](/processos/publicar-uma-versao/)**
 - **[…o cliente diz que o plugin não atualiza — o que eu confiro?](/processos/diagnostico-sem-atualizacao/)**
 

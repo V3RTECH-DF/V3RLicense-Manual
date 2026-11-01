@@ -11,6 +11,8 @@ Referência de campo por campo de cada aba — o que ensina o **por quê** e o p
 | Aba | Referência | Processos relacionados |
 |---|---|---|
 | Licenças e acessos | **[Licenças e acessos](/modulos/licencas/)** | [Emitir](/processos/emitir-licenca/), [Renovar](/processos/renovar-licenca/), [Revogar](/processos/revogar-licenca/), [Arquivar](/processos/arquivar-licenca/), [Gerenciar tokens de serviço](/processos/gerenciar-tokens-de-servico/) |
+| Plano e uso da licença | **[Plano e uso da licença](/modulos/plano-da-licenca/)** | [Resolver avisos do plano](/processos/resolver-avisos-do-plano/) |
+| Instalações silenciosas | **[Instalações silenciosas](/modulos/instalacoes-silenciosas/)** | [Acompanhar instalações silenciosas](/processos/acompanhar-instalacoes-silenciosas/) |
 | Ativações | **[Ativações](/modulos/ativacoes/)** | [Liberar uma ativação](/processos/liberar-ativacao/) |
 | Produtos | **[Produtos](/modulos/produtos/)** | [Registrar um plugin novo](/processos/cadastrar-produto/), [Produto gratuito](/processos/produto-gratuito/) |
 | Venda do plugin | **[Venda do plugin](/modulos/venda-do-plugin/)** | [Vender por assinatura](/processos/vender-por-assinatura/), [Vender perpétua/negociada](/processos/vender-perpetua-negociada/) |

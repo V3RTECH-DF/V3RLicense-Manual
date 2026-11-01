@@ -35,6 +35,21 @@ Licença comprada avisa o **cliente** por e-mail quando está perto de vencer (v
 - **Deixar o campo de e-mail com um endereço que ninguém lê é a forma mais comum de perder o prazo de uma isenção sem perceber** — o aviso sai certinho, só que para a caixa errada.
 - **Deixar a página de produtos disponíveis vazia não quebra nada** — o cliente cuja licença cobre um produto descontinuado ainda vê o contato. Mas é oportunidade perdida: quem estava disposto a pagar de novo não recebe nenhuma alternativa, só um e-mail para escrever.
 
+## Instalações silenciosas
+
+![Seção "Instalações silenciosas" de Configurações, com o campo "Prazo sem contato (horas)" preenchido com 48 e o botão Salvar](/assets/screenshots/configuracoes-prazo-silenciosas-desktop.png)
+
+**Prazo sem contato (horas)** — quanto tempo uma instalação de licença com plano pode ficar sem falar com o servidor antes de ser considerada **silenciosa**. O padrão é **48 horas**; o mínimo é 1 e o campo só aceita número inteiro.
+
+**O efeito do prazo:** a cada hora o servidor confere as instalações. Passou do prazo, você recebe **um e-mail por rodada** — com todas as instalações novas juntas — no **E-mail do operador** (o campo da primeira seção desta tela). Cada instalação é avisada **uma vez**; quando ela volta a se comunicar, chega **outro e-mail**, dizendo que voltou. Quem aparece e como tratar: **[Acompanhar instalações silenciosas](/processos/acompanhar-instalacoes-silenciosas/)**.
+
+![A mesma seção no celular](/assets/screenshots/configuracoes-prazo-silenciosas-mobile.png)
+
+- **Prazo curto demais enche a caixa de entrada:** instabilidade passageira vira e-mail. Prazo longo demais demora a avisar de um site que caiu de verdade.
+- **Mudar o prazo vale daqui para a frente.** Instalações que já foram avisadas não são avisadas de novo por causa disso.
+- **Sem E-mail do operador válido, o aviso não sai** — e a tela **Instalações silenciosas** continua mostrando as ocorrências.
+- **Valor inválido** (zero, negativo, texto) é recusado ao salvar, e o prazo anterior continua valendo.
+
 ## Chave de assinatura
 
 ![Card "Chave de assinatura" em Configurações, mostrando a fonte em uso, a chave pública e os botões Exportar chave privada e Importar](/assets/screenshots/configuracoes-chave-assinatura.png)

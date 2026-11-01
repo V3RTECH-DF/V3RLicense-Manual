@@ -158,3 +158,23 @@ Não — e o painel nem deixa: excluir cliente com licença é recusado, e a pr�
 ## Um plugin gratuito precisa de licença para receber atualização?
 
 Não, se o produto estiver marcado como **gratuito** em **Produtos**. Qualquer site recebe a atualização sem chave, e os sites que perguntam ficam registrados em **Sites do produto gratuito**. O plugin só aproveita isso depois de atualizado para uma versão nova do componente de licenciamento; até lá, ele continua pedindo uma chave. Veja **[Marcar um produto como gratuito](/processos/produto-gratuito/)**.
+
+## Recebi um e-mail "instalações sem contato há mais de 48h". O site do cliente caiu?
+
+Não necessariamente: significa que a instalação não falou com o servidor dentro do prazo, e o motivo pode ser o site fora do ar, o plugin desativado, um bloqueio de firewall ou só um site que fica parado fora de temporada. Abra **Instalações silenciosas**, veja o último contato e fale com o cliente. Veja **[Acompanhar instalações silenciosas](/processos/acompanhar-instalacoes-silenciosas/)**.
+
+## Ignorei o alerta de uma instalação. Se ela voltar, eu fico sabendo?
+
+Não: ignorar cala o aviso de silêncio **e** o de retorno, e a linha continua na lista como **Alerta ignorado** até você restaurar o monitoramento. Revise o filtro **Apenas ignoradas** de tempos em tempos.
+
+## Resolvi um aviso do plano e nada mudou na licença. Era para mudar?
+
+Não. **Resolver** só tira o aviso da fila; o plano, o pedido e a assinatura continuam como estão. Quem corrige é você, antes de resolver. Veja **[Resolver avisos do plano](/processos/resolver-avisos-do-plano/)**.
+
+## Um cliente comprou IA para um site hospedado por ele e a IA não apareceu no plano. É bug?
+
+Não: a IA da V3RTECH só existe na hospedagem pela V3RTECH, e o sistema recusa aplicá-la a uma licença no servidor do cliente. Aparece um aviso no plano da licença, e o valor deve ser devolvido manualmente na loja. Veja **[Como funciona a licença](/como-funciona/#a-ia-da-v3rtech-existe-só-na-hospedagem-pela-v3rtech)**.
+
+## Por que o histórico do plano mostra "Estornado em … (refunded)" em inglês?
+
+O texto entre parênteses é o motivo registrado pelo sistema — "refunded" é estorno e "cancelled" é cancelamento do pedido. A tela ainda não traduz esse trecho.

@@ -271,6 +271,12 @@ Isso significa que **deixar de pagar não corta o acesso no mesmo dia**: o clien
 **Impressão digital** (do certificado)
 : Resumo curto e único calculado a partir de um certificado inteiro — é o que identifica o certificado dentro da trava, sem precisar do arquivo completo.
 
+## A IA da V3RTECH existe só na hospedagem pela V3RTECH
+
+Alguns planos incluem **cursos com IA da V3RTECH**, e a IA pode ser comprada à parte (como assinatura ou como crédito). Ela roda na infraestrutura da V3RTECH, então **só funciona para quem tem o plugin hospedado pela V3RTECH**. Para um site no **servidor do próprio cliente**, a IA não está disponível — e o sistema não a aplica ao plano, mesmo que a compra tenha sido feita.
+
+Para explicar ao cliente: *"A IA da V3RTECH é um serviço que roda do nosso lado; por isso ela só vale para sites hospedados por nós. Se o seu site é hospedado por você, o plano funciona normalmente, só que sem a IA."* Cliente que comprou IA por engano para um site no servidor dele tem o valor devolvido; veja **[Resolver avisos do plano](/processos/resolver-avisos-do-plano/)**.
+
 ## Isenção para organizações filiadas à RIT
 
 Organizações do terceiro setor filiadas à RIT recebem licença **gratuita** — sem passar por venda. Hoje isso é feito emitindo a licença pela origem "Isenção — filiada à RIT", com validade normalmente anual, **renovada manualmente** pela mesma tela de renovação. Não existe hoje verificação automática contra uma fonte externa de filiação — está registrado como funcionalidade futura (V3RLicense-Code#4). Veja o passo a passo em **[Emitir uma isenção](/processos/emitir-isencao/)**.

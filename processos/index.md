@@ -30,6 +30,8 @@ Uma página por tarefa do dia a dia de quem opera o V3RLicense. Cada página exp
 - **[Reenviar a chave por e-mail](/processos/reenviar-chave/)**
 - **[Arquivar licenças antigas](/processos/arquivar-licenca/)**
 - **[Liberar uma ativação](/processos/liberar-ativacao/)**
+- **[Acompanhar instalações silenciosas](/processos/acompanhar-instalacoes-silenciosas/)** — site de cliente que parou de se comunicar
+- **[Resolver avisos do plano](/processos/resolver-avisos-do-plano/)** — estorno, troca de plano e IA que pedem decisão sua
 
 ## Publicação de versão
 
