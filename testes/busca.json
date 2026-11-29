@@ -1,0 +1,9 @@
+[
+  { "termo": "isencao", "espera": "/processos/emitir-isencao/", "ate": 3, "porque": "sem acento acha a tarefa de isenção" },
+  { "termo": "ativacao", "espera": "/processos/liberar-ativacao/", "ate": 3, "porque": "sem acento acha a tarefa de ativação" },
+  { "termo": "cobranca", "espera": "/modulos/origens/", "ate": 3, "porque": "a origem tem a opção Cobrança" },
+  { "termo": "cobranca", "espera": "/como-funciona/", "ate": 5, "porque": "renovação por cobrança é explicada aqui" },
+  { "termo": "cancelar licenca", "espera": "/processos/revogar-licenca/", "ate": 3, "porque": "sinônimo cancelar = revogar" },
+  { "termo": "prorrogar", "espera": "/processos/renovar-licenca/", "ate": 3, "porque": "sinônimo prorrogar = renovar; a palavra não aparece no manual, só o sinônimo a leva até a página" },
+  { "termo": "apagar dados", "espera": "/processos/anonimizar-cliente/", "ate": 3, "porque": "sinônimo apagar dados = anonimizar" }
+]
