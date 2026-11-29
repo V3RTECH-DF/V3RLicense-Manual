@@ -3,7 +3,7 @@
   "descricao": "Manual do usuário do V3RLicense — servidor de licenças dos plugins WordPress da V3RTECH e da RIT.",
   "dominio": "docs.v3rlicense.v3rtech.com.br",
   "inicial": "V",
-  "logo": "/assets/favicon.svg",
+  "logo": { "horizontal": "/assets/logo.svg" },
   "favicon": "/assets/favicon.svg",
   "cores": { "marca": "#24393a", "destaque": "#0f766e", "tinta": "#1e2d2b" },
   "copyright": "© 2026 V3RTECH. Uso interno V3RTECH/RIT.",
