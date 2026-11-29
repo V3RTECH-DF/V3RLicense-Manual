@@ -7,7 +7,7 @@ papeis:
   - desenvolvedor
 ---
 
-Esta seção é para **desenvolvedor** — quem vai fazer um plugin WordPress da casa falar com o V3RLicense: receber licenciamento e auto-atualização. Não é para quem opera o painel (essa trilha é o resto deste manual, a partir de **[Como faço…](/processos/)**).
+Esta seção é para **desenvolvedor** — quem vai fazer um plugin WordPress da casa falar com o V3RLicense: receber licenciamento e auto-atualização. Não é para quem opera o painel (essa trilha é o resto deste manual, a partir de **[Como faço para…](/processos/)**).
 
 O que dá o licenciamento e a auto-atualização a um plugin é a biblioteca **`v3rtech/v3r-core`** — um pacote Composer, mantido no repositório público [`V3RTECH-DF/V3RCore-Code`](https://github.com/V3RTECH-DF/V3RCore-Code), na tag **`v0.5.0`**. Ela fica embutida (prefixada) dentro do zip de cada plugin distribuído — o plugin cliente não faz nenhuma chamada de rede além das que o `v3r-core` já faz para o V3RLicense.
 

@@ -1,5 +1,5 @@
 ---
-title: Como faço…
+title: Como faço para…
 semSinonimos: true
 tema: comecar
 ordem: 3

@@ -16,7 +16,7 @@ Este manual é para a equipe da V3RTECH e da RIT, em dois papéis: quem **opera*
 
 ---
 
-## Como faço…
+## Como faço para…
 
 - **[…emitir uma licença?](/processos/emitir-licenca/)**
 - **[…vender um plugin por assinatura na loja?](/processos/vender-por-assinatura/)**
@@ -30,7 +30,7 @@ Este manual é para a equipe da V3RTECH e da RIT, em dois papéis: quem **opera*
 - **[…publicar uma versão nova?](/processos/publicar-uma-versao/)**
 - **[…o cliente diz que o plugin não atualiza — o que eu confiro?](/processos/diagnostico-sem-atualizacao/)**
 
-Veja o índice completo em **[Como faço…](/processos/)**.
+Veja o índice completo em **[Como faço para…](/processos/)**.
 
 ---
 
@@ -38,7 +38,7 @@ Veja o índice completo em **[Como faço…](/processos/)**.
 
 - **[Primeiros passos](/primeiros-passos/)** — o painel, a instalação e a primeira licença emitida, ponta a ponta.
 - **[Como funciona a licença](/como-funciona/)** — a política de licenciamento, para explicar ao cliente ou para consulta rápida.
-- **[Como faço…](/processos/)** — uma página por tarefa do dia a dia.
+- **[Como faço para…](/processos/)** — uma página por tarefa do dia a dia.
 - **[Telas do painel](/modulos/)** — referência de campo por campo de cada aba.
 - **[Preparar um plugin para o V3RLicense](/integrar-plugin/)** — para quem desenvolve: como integrar um plugin novo ou existente ao licenciamento e à auto-atualização.
 - **[Novidades](/novidades/)** — o que mudou a cada versão, em linguagem simples.

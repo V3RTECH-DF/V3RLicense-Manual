@@ -7,7 +7,7 @@ papeis:
   - operador
 ---
 
-Referência de campo por campo de cada aba — o que ensina o **por quê** e o passo a passo mora em **[Como faço…](/processos/)**; aqui é só "o que é este campo".
+Referência de campo por campo de cada aba — o que ensina o **por quê** e o passo a passo mora em **[Como faço para…](/processos/)**; aqui é só "o que é este campo".
 
 | Aba | Referência | Processos relacionados |
 |---|---|---|
